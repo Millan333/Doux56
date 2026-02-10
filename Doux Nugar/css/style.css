@@ -1,0 +1,347 @@
+/* 1. Tus Variables de Color (según tu imagen) */
+:root {
+    --rosa: #FFD1BA;
+    --azul: #BDE0FE;
+    --crema: #FDFCF0;
+    --lila: #CDB4DB;
+    --texto: #555; /* El gris que tenías en tu imagen para lectura */
+    --blanco-puro: #ffffff;
+}
+
+/* 2. Estilo Base */
+body {
+    font-family: 'Quicksand', sans-serif; /* Fuente amigable y profesional */
+    background-color: var(--crema); /* Fondo suave de tu paleta */
+    color: var(--texto);
+    margin: 0;
+}
+
+/* 3. Navegación (Header) */
+header {
+    background-color: var(--blanco-puro);
+    padding: 25px 0;
+    text-align: center;
+    border-bottom: 2px solid var(--lila);
+}
+
+.logo-texto {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--lila);
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.navbar {
+    background-color: var(--blanco-puro);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-bottom: 1px solid var(--azul);
+}
+
+.navbar a {
+    color: var(--texto);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.navbar a.active {
+    color: var(--lila);
+    border-bottom: 2px solid var(--lila);
+}
+
+/* 4. Grid de Productos (Estructura del video pero en claro) */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px 10%;
+}
+
+.card {
+    background-color: var(--blanco-puro);
+    border: 1px solid var(--azul);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px; /* Bordes ligeramente suaves */
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--rosa);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.img-container img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: var(--texto);
+}
+
+.precio {
+    color: var(--lila);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 5. Página de Detalle de Producto */
+.producto-flex {
+    display: flex;
+    gap: 40px;
+    padding: 50px 10%;
+    align-items: center;
+    background-color: var(--blanco-puro);
+    margin: 20px 10%;
+    border-radius: 15px;
+}
+
+.input-cantidad {
+    background: var(--crema);
+    border: 1px solid var(--azul);
+    color: var(--texto);
+    padding: 10px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* Botón Comprar en tus colores */
+.btn-comprar {
+    background-color: var(--rosa);
+    border: none;
+    color: var(--texto);
+    padding: 12px 35px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: var(--lila);
+    color: white;
+}
+
+/* 6. Pie de Página */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    color: var(--texto);
+    opacity: 0.7;
+}
+/* Esto afectará a TODAS las imágenes de tu página */
+img {
+    width: 100px !important;
+    height: 100px !important;
+    object-fit: cover !important;
+    border: color( #CDB4DB); /* Si ves un borde rojo, el código sí sirve */
+}
+.tex-1{
+    text-align: center;
+}
+/* 1. Crea la fila de 4 columnas perfectas */
+.contenedor-productos {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important; /* 4 columnas iguales */
+    gap: 25px !important;    /* Espacio entre tarjetas */
+    padding: 30px !important;
+    max-width: 1200px;
+    margin: 0 auto;          /* Centra todo el catálogo en la pantalla */
+}
+
+/* 2. Estilo de la Tarjeta */
+.tarjeta {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;      /* Centra todo el texto automáticamente */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Sombra muy suave */
+    display: flex;
+    flex-direction: column;  /* Alinea los elementos en vertical */
+    align-items: center;     /* Centra los elementos horizontalmente */
+}
+
+/* 3. Estilo del Texto (Arriba) */
+.tarjeta h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #333;
+    font-family: sans-serif;
+}
+
+.precio {
+    color: #b5a4a4;          /* Color lila suave como tu logo */
+    font-weight: bold;
+    margin-bottom: 15px;     /* Espacio antes de la imagen */
+}
+
+/* 4. Estilo de la Imagen (Abajo) */
+.tarjeta img {
+    width: 100% !important;
+    height: 180px !important; /* Todas miden lo mismo */
+    object-fit: cover !important; /* No se deforman */
+    border-radius: 8px;
+}
+.nosotros {
+  background-color: var(--crema); /* fondo oscuro */
+  color: var(--texto);
+  padding: 80px 10%;
+}
+
+.nosotros-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.nosotros-texto {
+  width: 55%;
+}
+
+.nosotros-texto h2 {
+  color: var(--azul); /* amarillo como en la otra */
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.nosotros-texto p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.nosotros-imagen {
+  width: 80%;
+  text-align: center;
+}
+
+.nosotros-imagen img {
+  width: 100%;
+  max-width: 350px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Oswald", sans-serif;
+}
+
+body {
+  background-color: #f6f3ef;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background-color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.logo-texto {
+  color: #c9a2b8;
+  letter-spacing: 4px;
+  font-size: 28px;
+}
+
+.navbar {
+  margin-top: 10px;
+}
+
+.nav-item {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+/* CONTENEDOR PRODUCTO */
+.detalle-compra {
+  max-width: 850px;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+#nombre-producto {
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* FLEX PRODUCTO */
+.producto-flex {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.foto-principal img {
+  width: 180px;
+  border-radius: 14px;
+}
+
+/* INFO */
+.info-compra {
+  flex: 1;
+}
+
+.descripcion {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* CONTROLES */
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.input-cantidad {
+  width: 60px;
+  padding: 8px;
+  text-align: center;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-comprar {
+  background-color: #d6a4b6;
+  border: none;
+  padding: 10px 28px;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.btn-comprar:hover {
+  background-color: #c18aa0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .producto-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .controles {
+    justify-content: center;
+  }
+}

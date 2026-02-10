@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comprar - Doux Nuage</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/img/logo.jpeg">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo-texto">DOUX NUAGE</h1>
+        <nav class="navbar">
+            <a href="index.html" class="nav-item">TIENDA</a>
+            <a href="nosotros.html" class="nav-item">NOSOTROS</a>
+        </nav>
+    </header>
+
+    <main class="detalle-compra tex-1">
+        <h2  id="nombre-producto">PANES</h2>
+        
+        <div class="producto-flex">
+            <div class="foto-principal">
+                <img id="imagen-producto" src="/img/img1.jpeg" alt="Producto">
+            </div>
+            
+            <div class="info-compra">
+                <p class="descripcion">Nuestros panes están horneados con piedra volcánica para una costra perfecta.</p>
+                
+                <div class="controles">
+                    <input type="number" id="cantidad" value="1" min="1" max="10"class="input-cantidad">
+                    <button onclick="enviarPedido()" class="btn-comprar">COMPRAR</button>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="/js/tienda.js"></script>
+</body>
+</html>
